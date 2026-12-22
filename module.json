@@ -1,0 +1,25 @@
+{
+  "id": "nsmd-star-map",
+  "title": "NSMD Star Map",
+  "description": "A rotatable 3D map of the stars within 100 light-years of Earth, with FTL travel times, for the Nazis Spacemen Must Die! campaign.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Keith"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/star-map.css"
+  ],
+  "socket": true,
+  "url": "https://github.com/hendelmasad/nsmd-star-map",
+  "manifest": "https://raw.githubusercontent.com/hendelmasad/nsmd-star-map/main/module.json",
+  "download": "https://github.com/hendelmasad/nsmd-star-map/archive/refs/heads/main.zip"
+}
