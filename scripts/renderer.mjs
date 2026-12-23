@@ -29,7 +29,7 @@ export function paint(g,w,h,o,mem,STARS){
   if(o.drop)for(const{s,q}of list){if(Math.abs(s.z)<.3)continue;const b=P({x:s.x,y:s.y,z:0});if(!b)continue;
     g.globalAlpha=shade(q)*(s.n===o.sel?1:s.lore?.62:.34);g.strokeStyle=s.n===o.sel?'#ff7d6b':s.c;g.lineWidth=s.n===o.sel?2:1.1;
     g.setLineDash(s.z<0?[3,5]:[]);g.beginPath();g.moveTo(q.x,q.y);g.lineTo(b.x,b.y);g.stroke();g.setLineDash([]);
-    g.fillStyle=g.strokeStyle;g.beginPath();g.ellipse(b.x,b.y,3,1+2*Math.sin(o.el*rad),0,0,7);g.fill()}
+    g.fillStyle=g.strokeStyle;g.beginPath();g.ellipse(b.x,b.y,3,1+2*Math.abs(Math.sin(o.el*rad)),0,0,7);g.fill()}
   // measured route
   const A=by(o.from),B=by(o.sel);
   if(A&&B&&A!==B){const a=P(A),b=P(B);if(a&&b){g.globalAlpha=.95;g.strokeStyle='#ff7d6b';g.lineWidth=2;g.beginPath();g.moveTo(a.x,a.y);g.lineTo(b.x,b.y);g.stroke()}}

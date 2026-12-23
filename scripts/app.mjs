@@ -107,7 +107,7 @@ export class StarMap extends ApplicationV2 {
     };
     for (const b of el.querySelectorAll("[data-a]")) b.onclick = () => act[b.dataset.a]();
 
-    const zoom = f => { this.#goal = null; S.V = Math.max(9, Math.min(150, S.V * f)); this.#need = true; };
+    const zoom = f => { this.#goal = null; S.V = Math.max(9.5, Math.min(150, S.V * f)); this.#need = true; };
     const turn = (dx, dy) => { S.spin = false; this.#goal = null; S.az -= dx; S.el = Math.max(-89.9, Math.min(89.9, S.el + dy)); this.#toggles(); };
     const pts = new Map(); let moved = 0, gap = 0;
     cv.onpointerdown = e => { cv.setPointerCapture(e.pointerId); if (!pts.size) moved = 0; pts.set(e.pointerId, [e.clientX, e.clientY]); gap = 0; };
