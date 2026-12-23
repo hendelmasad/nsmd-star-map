@@ -2,7 +2,7 @@
   "id": "nsmd-star-map",
   "title": "NSMD Star Map",
   "description": "A rotatable 3D map of the stars within 100 light-years of Earth, with FTL travel times, for the Nazis Spacemen Must Die! campaign.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "authors": [
     {
       "name": "Keith"
